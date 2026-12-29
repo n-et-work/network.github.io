@@ -111,181 +111,181 @@ layout: default
 <br>
 
 <small>January 2024 · Field Notes</small><br>
-[Network Field Notes — January 2024](https://paragraph.com/@network/network-field-notes-january-2024)
+[Network Field Notes — January 2024](/2024/01/31/network-field-notes-january-2024.html)
 <br>
 
 <small>December 2023 · Field Notes</small><br>
-[Network Field Notes — December 2023](https://paragraph.com/@network/network-field-notes-december-2023)
+[Network Field Notes — December 2023](/2023/12/31/network-field-notes-december-2023.html)
 <br>
 
 <small>November 2023 · Field Notes</small><br>
-[Network Field Notes — November 2023](https://paragraph.com/@network/network-field-notes-november-2023)
+[Network Field Notes — November 2023](/2023/11/30/network-field-notes-november-2023.html)
 <br>
 
 <small>October 2023 · Field Notes</small><br>
-[Network Field Notes — October 2023](https://paragraph.com/@network/network-field-notes-october-2023)
+[Network Field Notes — October 2023](/2023/10/31/network-field-notes-october-2023.html)
 <br>
 
 <small>September 2023 · Field Notes</small><br>
-[Network Field Notes — September 2023](https://paragraph.com/@network/network-field-notes-september-2023)
+[Network Field Notes — September 2023](/2023/09/30/network-field-notes-september-2023.html)
 <br>
 
 <small>August 2023 · Field Notes</small><br>
-[Network Field Notes — August 2023](https://paragraph.com/@network/network-field-notes-august-2023)
+[Network Field Notes — August 2023](/2023/08/31/network-field-notes-august-2023.html)
 <br>
 
 <small>July 2023 · Field Notes</small><br>
-[Network Field Notes — July 2023](https://paragraph.com/@network/network-field-notes-july-2023)
+[Network Field Notes — July 2023](/2023/07/31/network-field-notes-july-2023.html)
 <br>
 
 <small>June 2023 · Field Notes</small><br>
-[Network Field Notes — June 2023](https://paragraph.com/@network/network-field-notes-june-2023)
+[Network Field Notes — June 2023](/2023/06/30/network-field-notes-june-2023.html)
 <br>
 
 <small>May 2023 · Field Notes</small><br>
-[Network Field Notes — May 2023](https://paragraph.com/@network/network-field-notes-may-2023)
+[Network Field Notes — May 2023](/2023/05/31/network-field-notes-may-2023.html)
 <br>
 
 <small>April 2023 · Field Notes</small><br>
-[Network Field Notes — April 2023](https://paragraph.com/@network/network-field-notes-april-2023)
+[Network Field Notes — April 2023](/2023/04/30/network-field-notes-april-2023.html)
 <br>
 
 <small>March 2023 · Field Notes</small><br>
-[Network Field Notes — March 2023](https://paragraph.com/@network/network-field-notes-march-2023)
+[Network Field Notes — March 2023](/2023/03/31/network-field-notes-march-2023.html)
 <br>
 
 <small>February 2023 · Field Notes</small><br>
-[Network Field Notes — February 2023](https://paragraph.com/@network/network-field-notes-february-2023)
+[Network Field Notes — February 2023](/2023/02/28/network-field-notes-february-2023.html)
 <br>
 
 <small>January 2023 · Field Notes</small><br>
-[Network Field Notes — January 2023](https://paragraph.com/@network/network-field-notes-january-2023)
+[Network Field Notes — January 2023](/2023/01/31/network-field-notes-january-2023.html)
 <br>
 
 <small>December 2022 · Field Notes</small><br>
-[Network Field Notes — December 2022](https://paragraph.com/@network/network-field-notes-december-2022)
+[Network Field Notes — December 2022](/2022/12/31/network-field-notes-december-2022.html)
 <br>
 
 <small>November 2022 · Field Notes</small><br>
-[Network Field Notes — November 2022](https://paragraph.com/@network/network-field-notes-november-2022)
+[Network Field Notes — November 2022](/2022/11/30/network-field-notes-november-2022.html)
 <br>
 
 <small>October 2022 · Field Notes</small><br>
-[Network Field Notes — October 2022](https://paragraph.com/@network/network-field-notes-october-2022)
+[Network Field Notes — October 2022](/2022/10/31/network-field-notes-october-2022.html)
 <br>
 
 <small>September 2022 · Field Notes</small><br>
-[Network Field Notes — September 2022](https://paragraph.com/@network/network-field-notes-september-2022)
+[Network Field Notes — September 2022](/2022/09/30/network-field-notes-september-2022.html)
 <br>
 
 <small>August 2022 · Field Notes</small><br>
-[Network Field Notes — August 2022](https://paragraph.com/@network/network-field-notes-august-2022)
+[Network Field Notes — August 2022](/2022/08/31/network-field-notes-august-2022.html)
 <br>
 
 <small>July 2022 · Field Notes</small><br>
-[Network Field Notes — July 2022](https://paragraph.com/@network/network-field-notes-july-2022)
+[Network Field Notes — July 2022](/2022/07/31/network-field-notes-july-2022.html)
 <br>
 
 <small>June 2022 · Field Notes</small><br>
-[Network Field Notes — June 2022](https://paragraph.com/@network/network-field-notes-june-2022)
+[Network Field Notes — June 2022](/2022/06/30/network-field-notes-june-2022.html)
 <br>
 
 <small>May 2022 · Field Notes</small><br>
-[Network Field Notes — May 2022](https://paragraph.com/@network/network-field-notes-may-2022)
+[Network Field Notes — May 2022](/2022/05/31/network-field-notes-may-2022.html)
 <br>
 
 <small>April 2022 · Field Notes</small><br>
-[Network Field Notes — April 2022](https://paragraph.com/@network/network-field-notes-april-2022)
+[Network Field Notes — April 2022](/2022/04/30/network-field-notes-april-2022.html)
 <br>
 
 <small>March 2022 · Field Notes</small><br>
-[Network Field Notes — March 2022](https://paragraph.com/@network/network-field-notes-march-2022)
+[Network Field Notes — March 2022](/2022/03/31/network-field-notes-march-2022.html)
 <br>
 
 <small>February 2022 · Field Notes</small><br>
-[Network Field Notes — February 2022](https://paragraph.com/@network/network-field-notes-february-2022)
+[Network Field Notes — February 2022](/2022/02/28/network-field-notes-february-2022.html)
 <br>
 
 <small>January 2022 · Field Notes</small><br>
-[Network Field Notes — January 2022](https://paragraph.com/@network/network-field-notes-january-2022)
+[Network Field Notes — January 2022](/2022/01/31/network-field-notes-january-2022.html)
 <br>
 
 <small>December 2021 · Field Notes</small><br>
-[Network Field Notes — December 2021](https://paragraph.com/@network/network-field-notes-december-2021)
+[Network Field Notes — December 2021](/2021/12/31/network-field-notes-december-2021.html)
 <br>
 
 <small>November 2021 · Field Notes</small><br>
-[Network Field Notes — November 2021](https://paragraph.com/@network/network-field-notes-november-2021)
+[Network Field Notes — November 2021](/2021/11/30/network-field-notes-november-2021.html)
 <br>
 
 <small>October 2021 · Field Notes</small><br>
-[Network Field Notes — October 2021](https://paragraph.com/@network/network-field-notes-october-2021)
+[Network Field Notes — October 2021](/2021/10/31/network-field-notes-october-2021.html)
 <br>
 
 <small>September 2021 · Field Notes</small><br>
-[Network Field Notes — September 2021](https://paragraph.com/@network/network-field-notes-september-2021)
+[Network Field Notes — September 2021](/2021/09/30/network-field-notes-september-2021.html)
 <br>
 
 <small>August 2021 · Field Notes</small><br>
-[Network Field Notes — August 2021](https://paragraph.com/@network/network-field-notes-august-2021)
+[Network Field Notes — August 2021](/2021/08/31/network-field-notes-august-2021.html)
 <br>
 
 <small>July 2021 · Field Notes</small><br>
-[Network Field Notes — July 2021](https://paragraph.com/@network/network-field-notes-july-2021)
+[Network Field Notes — July 2021](/2021/07/31/network-field-notes-july-2021.html)
 <br>
 
 <small>June 2021 · Field Notes</small><br>
-[Network Field Notes — June 2021](https://paragraph.com/@network/network-field-notes-june-2021)
+[Network Field Notes — June 2021](/2021/06/30/network-field-notes-june-2021.html)
 <br>
 
 <small>May 2021 · Field Notes</small><br>
-[Network Field Notes — May 2021](https://paragraph.com/@network/network-field-notes-may-2021)
+[Network Field Notes — May 2021](/2021/05/31/network-field-notes-may-2021.html)
 <br>
 
 <small>April 2021 · Field Notes</small><br>
-[Network Field Notes — April 2021](https://paragraph.com/@network/network-field-notes-april-2021)
+[Network Field Notes — April 2021](/2021/04/30/network-field-notes-april-2021.html)
 <br>
 
 <small>March 2021 · Field Notes</small><br>
-[Network Field Notes — March 2021](https://paragraph.com/@network/network-field-notes-march-2021)
+[Network Field Notes — March 2021](/2021/03/31/network-field-notes-march-2021.html)
 <br>
 
 <small>February 2021 · Field Notes</small><br>
-[Network Field Notes — February 2021](https://paragraph.com/@network/network-field-notes-february-2021)
+[Network Field Notes — February 2021](/2021/02/28/network-field-notes-february-2021.html)
 <br>
 
 <small>January 2021 · Field Notes</small><br>
-[Network Field Notes — January 2021](https://paragraph.com/@network/network-field-notes-january-2021)
+[Network Field Notes — January 2021](/2021/01/31/network-field-notes-january-2021.html)
 <br>
 
 <small>December 2020 · Field Notes</small><br>
-[Network Field Notes — December 2020](https://paragraph.com/@network/network-field-notes-december-2020)
+[Network Field Notes — December 2020](/2020/12/31/network-field-notes-december-2020.html)
 <br>
 
 <small>November 2020 · Field Notes</small><br>
-[Network Field Notes — November 2020](https://paragraph.com/@network/network-field-notes-november-2020)
+[Network Field Notes — November 2020](/2020/11/30/network-field-notes-november-2020.html)
 <br>
 
 <small>October 2020 · Field Notes</small><br>
-[Network Field Notes — October 2020](https://paragraph.com/@network/network-field-notes-october-2020)
+[Network Field Notes — October 2020](/2020/10/31/network-field-notes-october-2020.html)
 <br>
 
 <small>September 2020 · Field Notes</small><br>
-[Network Field Notes — September 2020](https://paragraph.com/@network/network-field-notes-september-2020)
+[Network Field Notes — September 2020](/2020/09/30/network-field-notes-september-2020.html)
 <br>
 
 <small>August 2020 · Field Notes</small><br>
-[Network Field Notes — August 2020](https://paragraph.com/@network/network-field-notes-august-2020)
+[Network Field Notes — August 2020](/2020/08/31/network-field-notes-august-2020.html)
 <br>
 
 <small>July 2020 · Field Notes</small><br>
-[Network Field Notes — July 2020](https://paragraph.com/@network/network-field-notes-july-2020)
+[Network Field Notes — July 2020](/2020/07/31/network-field-notes-july-2020.html)
 <br>
 
 <small>June 2020 · Field Notes</small><br>
-[Network Field Notes — June 2020](https://paragraph.com/@network/network-field-notes-june-2020)
+[Network Field Notes — June 2020](/2020/06/30/network-field-notes-june-2020.html)
 <br>
 
 <small>May 2020 · Field Notes</small><br>
-[Network Field Notes — May 2020](https://paragraph.com/@network/network-field-notes-may-2020)
+[Network Field Notes — May 2020](/2020/05/31/network-field-notes-may-2020.html)
 <br>
