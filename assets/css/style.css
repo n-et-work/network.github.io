@@ -100,3 +100,4 @@ details.menu nav{position:absolute;right:0;top:38px;width:220px;background:#fff;
 details.menu nav small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:11px;margin:14px 0 6px}
 details.menu nav small:first-child{margin-top:0}
 details.menu nav a{display:block;color:var(--title);text-decoration:none;font-weight:600;padding:4px 0}
+.site-title{font-size:28px;font-weight:600;letter-spacing:-0.03em;color:var(--title);text-decoration:none}
