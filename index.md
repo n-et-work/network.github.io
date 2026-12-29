@@ -6,6 +6,10 @@ layout: default
 </head>
 ---
 
+<small>December 28, 2026</small><br>
+[Independent daemons, Store & what's next](/2026/12/28/december-changelog.html)
+<br>
+
 <small>December 21, 2026</small><br>
 [Nodes, Starlight v1 & local AI](/2026/12/21/december-changelog.html)
 <br>
