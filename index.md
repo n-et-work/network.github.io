@@ -7,7 +7,7 @@ layout: default
 ---
 
 <small>December 28, 2026</small><br>
-[Independent daemons, Store & new apps](/2026/12/28/december-changelog.html)
+[Preview: independent daemons, Store & what's next](/2026/12/28/december-changelog.html)
 <br>
 
 <small>December 21, 2026</small><br>
