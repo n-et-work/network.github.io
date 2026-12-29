@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Preview: independent daemons, Store & what's next"
+title: "Independent daemons, Store & what's next"
 date: 2026-12-28T23:59:00+00:00
 ---
 
-<b><font size="5">Preview: independent daemons, Store & what's next</font></b>
+<b><font size="5">Independent daemons, Store & what's next</font></b>
 
 Dec 28, 2026 <b>·</b> 212 updates <b>·</b> 12 major updates
 
