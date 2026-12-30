@@ -1,0 +1,54 @@
+---
+layout: default
+title: "Network Field Notes — January 2026"
+date: 2026-01-31T12:00:00+00:00
+---
+
+<b><font size="5">Network Field Notes — January 2026</font></b>
+
+[_Network_](https://netxork.com) _builds tools for new states of mind._ [_Nexus_](https://netxork.com/nexus) _tracks the field._
+
+<b><font size="5">Interfaces, at scale</font></b>
+January 2026 was a month when brain-computer interfaces stopped sounding like a research programme and started sounding like an industry. On January 8, BrainCo closed a CNY 2 billion financing round — about $286 million — co-led by IDG Capital and Walden International, with Lens Technology and OmniVision as strategic investors. Days later it was reported to have confidentially filed for a Hong Kong IPO. It was described as the largest BCI financing outside Neuralink.
+
+The counter-bet arrived a week later. On January 15, Merge Labs emerged from stealth with a $252 million seed round led by OpenAI, at a reported valuation of about $850 million. Co-founded by Sam Altman with Mikhail Shapiro, Tyson Aflalo and Sumner Norman, and spun out of the nonprofit Forest Neurotech, Merge is pursuing non-invasive interfaces using ultrasound and molecular tools rather than electrodes — reading and modulating the brain without an implant. Bain Capital, Fifty Years and Gabe Newell also backed the round.
+
+The invasive side answered with numbers of its own. On January 28, Neuralink published "Two Years of Telepathy": 21 participants enrolled worldwide across its PRIME, CONVOY and VOICE trials, up from 12 the previous September, with zero serious device-related adverse events reported. Participants were typing up to 40 words per minute by imagining finger movements, one had controlled a robotic arm to feed himself, and the VOICE trial aims at restoring real-time speech. The next implant is planned to roughly triple the electrode count, to about 3,000.
+
+Between the giants, the plumbing got built. On January 12, Precision Neuroscience and Medtronic announced a partnership to integrate Precision's Layer 7 cortical interface — a thin-film surface array cleared by the FDA in 2025 for temporary use up to 30 days — with Medtronic's StealthStation surgical navigation system, already installed in neurosurgery suites worldwide. It is a step toward interfaces arriving through standard operating-room workflows rather than bespoke research setups.
+
+And stimulation found a clinical target: on January 13, Enspire DBS Therapy raised $10.3 million to advance its RESTORE pivotal study, combining deep-brain stimulation with rehabilitative training for chronic upper-limb impairment after stroke. Smaller studies widened the vocabulary of control itself — one tested whether imagining singing can complement motor imagery as an EEG control task, another examined how autonomy should be shared between human neural input and robotic assistance. The question is shifting from whether a mind can move a machine to how much of the moving each side should do.
+
+<b><font size="5">Medicines for the mind</font></b>
+Psychedelic medicine kept moving toward pivotal trials, and toward shorter experiences. On January 5, the FDA lifted the clinical hold on GH Research's inhaled 5-MeO-DMT, GH001, clearing US enrolment for a global Phase 3 programme in treatment-resistant depression. Its Phase 2b had met its primary endpoint with a 15.5-point placebo-adjusted MADRS reduction on Day 8, 57.5% remission that day and 73% at six months — with a median psychoactive experience of about 11 minutes and no required psychotherapy.
+
+On January 20, Reunion Neuroscience reported full Phase 2 data for RE104 in postpartum depression: in 84 women with moderate-to-severe illness, a single 30 mg dose cut MADRS scores by 23.0 points at Day 7 against a subperceptual control, with benefit from Day 1 through Day 28. After an End-of-Phase 2 meeting with the FDA, the company expected a single successful Phase 3 trial, starting in 2026, to complete its registration package. Postpartum depression has almost no rapid-acting options; that is what makes the result matter beyond the numbers.
+
+The literature around these trials kept its footing. The year opened with a randomized study of supervised psilocybin therapy in difficult-to-treat depression, contributed to by James Rucker — evidence for a specified study, not a general licence — and a scholarly review by Christopher Pittenger on the neurobiological mechanisms and treatment of obsessive-compulsive disorder. At the gentler end, a January 30 study found microdose psilocybin safe and feasible in 20 adults with advanced incurable illness: a three-week escalating regimen of 1–3 mg, no serious adverse events, 76% completion, and signals of reduced distress. Care at the end of life, rather than high-dose therapy.
+
+Meanwhile the practice outside the clinic got counted. RAND's first report from its 2025 Psychedelics Survey of 10,122 adults estimated that about 9.55 million US adults microdosed psilocybin, LSD or MDMA in 2025 — 3.7% of adults, with psilocybin the most used. Whatever regulators decide, the behaviour is already population-scale.
+
+<b><font size="5">Consciousness, measured</font></b>
+Underneath the devices and drugs, the basic science kept asking what consciousness is and how it could be measured. On January 28, a Nature Human Behaviour study showed that across humans, macaques, marmosets and mice, diverse anaesthetics convergently break down information integration in the brain, with dynamics becoming harder to control — reversed by thalamic deep-brain stimulation on re-awakening. A cross-species signature of losing consciousness is also a candidate marker for tracking it.
+
+Other work probed the edges. A multisite registered report replicated an experiment on unconscious working memory across laboratories. TMS-EEG perturbation complexity was examined as a measure of brain dynamics in early Alzheimer's disease. An editorial introduced a research collection on neurocomputational models of cognition and decision-making, and a conceptual paper weighed the default assumptions science and ethics make about whether entities are conscious at all — uncertainty, made explicit, rather than a verdict.
+
+Method itself was under examination. One paper worked through the tension between phenomenological reduction and quantitative psychology in studying self-consciousness: how to respect subjective experience while still measuring something reliable. EEG studies compared meditators and non-meditators across tasks from meditation to arithmetic, and another monitored trance states during mind-body practice with the bispectral index, a measure derived from electrical brain signals — asking both what such monitoring can show about altered states and where it misleads.
+
+<b><font size="5">Sleep, dreams and practice</font></b>
+Sleep research turned toward consequences. The Sleep Research Society Foundation named a four-investigator team, supported through an unrestricted Jazz Pharmaceuticals grant, to study how idiopathic hypersomnia relates to later cardiovascular, metabolic and renal outcomes — excessive sleepiness followed beyond symptom measurement, into the body it lives in.
+
+The consumer side converged on the same territory. At CES on January 6, Earable Neuroscience joined the National Sleep Foundation's SleepTech Network and unveiled a SuperBrain Edition of its EEG-based FRENZ Brainband, positioning neural sensing, industrial design and sleep technology as one platform — a positioning, not yet a clinical validation of every advertised improvement. On January 22, ŌURA and the National University of Singapore launched a joint laboratory combining wearable biometric data with the university's sleep and cognition expertise, to study sleep, activity and health in real-world settings.
+
+Dreams got their mechanism reviewed. A narrative review of 38 studies, published January 21, found lucid dreaming engaging prefrontal and parietal areas, gamma oscillations and cholinergic and dopaminergic signalling, with preliminary evidence for nightmare reduction and PTSD symptom relief. Preliminary is the honest word — but the circuitry of knowing you are dreaming, while dreaming, is becoming describable.
+
+Practice, meanwhile, went personal and algorithmic. On January 6, Insight Timer launched AI intention-setting: users choose a daily intention — sleep, stress, anxiety, focus, gratitude — and receive a personalized guided meditation each morning. Sensie added smart notifications to its nervous-system self-monitoring app, using phone motion sensors for purported markers of bodily stress; the functionality is documented, the inference still needs independent validation. A randomized study followed mindfulness and self-compassion training for distance-education students out to a three-month follow-up, asking whether remote contemplative training persists. An eight-week programme combining classical music listening with guided reflection reported increased self-reported metacognitive awareness and empathy in 50 adults. And on January 4, Tara Mandala published Lama Tsultrim Allione's Song of the Vajra teaching, a Dzogchen sound practice carried in Tibetan Buddhist lineage — the oldest technology in this month's notes, still being transmitted.
+
+Two quieter announcements pointed at longer arcs. In Geneva, All Here announced a Bio-Intelligence Initiative investigating measurable neural activity during sustained meditation and whether such patterns can inform biological computing — a hypothesis, not a demonstrated result. Masawa Fund partnered with the German social-finance platform bcause to channel philanthropic capital into early-stage mental-wellness companies, recycling returns into charitable purposes.
+
+<b><font size="5">Capital and gatherings</font></b>
+Institutions placed their own bets. On January 8, Rice University's Brain Institute awarded its first cross-institutional seed grants — four collaborative projects chosen from 40 proposals, spanning seizure intervention, brain blood-vessel disorders, post-hemorrhage risk and preserving language during neurosurgery.
+
+And the field scheduled its meetings. The International Conference on Mindfulness Asia-Pacific 2026 was announced for October 19–24 in Seoul, hosted by Wonkwang University, on mindfulness for life and ecological transformation. The 7th International Brain Stimulation Conference was set for February 21–24, 2027, in Lyon — DBS, TMS, ultrasound, VNS and neuroprostheses under one roof.
+
+January 2026 held an 11-minute psychedelic experience and a 3,000-electrode implant, a song from the Vajra tradition and an AI choosing the morning meditation. The frontier is no longer one frontier. It is several, advancing at once, and the work is learning which of them actually change a mind for the better.

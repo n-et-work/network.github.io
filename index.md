@@ -6,6 +6,10 @@ layout: default
 </head>
 ---
 
+<small>December 2026 · Field Notes</small><br>
+[Network Field Notes — December 2026](/2026/12/31/network-field-notes-december-2026.html)
+<br>
+
 <small>December 28, 2026</small><br>
 [Independent daemons, Store & what's next](/2026/12/28/december-changelog.html)
 <br>
@@ -28,6 +32,10 @@ layout: default
 
 <small>December 1, 2026</small><br>
 [Building Network Mac: Network's feed, search and local chat, native on the desktop](/2026/12/01/network-mac.html)
+<br>
+
+<small>November 2026 · Field Notes</small><br>
+[Network Field Notes — November 2026](/2026/11/30/network-field-notes-november-2026.html)
 <br>
 
 <small>November 30, 2026</small><br>
@@ -62,6 +70,10 @@ layout: default
 [Building Starlight iOS: A personal daemon for your mind](/2026/11/03/starlight-ios.html)
 <br>
 
+<small>October 2026 · Field Notes</small><br>
+[Network Field Notes — October 2026](/2026/10/31/network-field-notes-october-2026.html)
+<br>
+
 <small>October 31, 2026</small><br>
 [Starlight web: A daemon that knows you and checks in](/2026/10/31/starlight-web.html)
 <br>
@@ -82,32 +94,160 @@ layout: default
 [Network v0.8: Feeling Box & Mind Tools](/network08)
 <br>
 
+<small>September 2026 · Field Notes</small><br>
+[Network Field Notes — September 2026](/2026/09/30/network-field-notes-september-2026.html)
+<br>
+
 <small>September 2026</small><br>
 [Network v0.7: Artifact Marketplace](/network07)
+<br>
+
+<small>August 2026 · Field Notes</small><br>
+[Network Field Notes — August 2026](/2026/08/31/network-field-notes-august-2026.html)
 <br>
 
 <small>August 2026</small><br>
 [Network v0.6: Artifacts](/network06)
 <br>
 
+<small>July 2026 · Field Notes</small><br>
+[Network Field Notes — July 2026](/2026/07/31/network-field-notes-july-2026.html)
+<br>
+
 <small>July 2026</small><br>
 [Network v0.5: Journeys](/network05)
+<br>
+
+<small>June 2026 · Field Notes</small><br>
+[Network Field Notes — June 2026](/2026/06/30/network-field-notes-june-2026.html)
 <br>
 
 <small>June 2026</small><br>
 [Network v0.4: Circles](/network04)
 <br>
 
+<small>May 2026 · Field Notes</small><br>
+[Network Field Notes — May 2026](/2026/05/31/network-field-notes-may-2026.html)
+<br>
+
+<small>April 2026 · Field Notes</small><br>
+[Network Field Notes — April 2026](/2026/04/30/network-field-notes-april-2026.html)
+<br>
+
+<small>March 2026 · Field Notes</small><br>
+[Network Field Notes — March 2026](/2026/03/31/network-field-notes-march-2026.html)
+<br>
+
 <small>March 2026</small><br>
 [Network v0.3: Read Receipts & Public/Private Fragments](/network03)
+<br>
+
+<small>February 2026 · Field Notes</small><br>
+[Network Field Notes — February 2026](/2026/02/28/network-field-notes-february-2026.html)
 <br>
 
 <small>February 2026</small><br>
 [Network v0.2: Agents, Echoes & Network+](/network02)
 <br>
 
+<small>January 2026 · Field Notes</small><br>
+[Network Field Notes — January 2026](/2026/01/31/network-field-notes-january-2026.html)
+<br>
+
 <small>January 2026</small><br>
 [Network v0.1: Fragments, Feed & Nodes](/network01)
+<br>
+
+<small>December 2025 · Field Notes</small><br>
+[Network Field Notes — December 2025](/2025/12/31/network-field-notes-december-2025.html)
+<br>
+
+<small>November 2025 · Field Notes</small><br>
+[Network Field Notes — November 2025](/2025/11/30/network-field-notes-november-2025.html)
+<br>
+
+<small>October 2025 · Field Notes</small><br>
+[Network Field Notes — October 2025](/2025/10/31/network-field-notes-october-2025.html)
+<br>
+
+<small>September 2025 · Field Notes</small><br>
+[Network Field Notes — September 2025](/2025/09/30/network-field-notes-september-2025.html)
+<br>
+
+<small>August 2025 · Field Notes</small><br>
+[Network Field Notes — August 2025](/2025/08/31/network-field-notes-august-2025.html)
+<br>
+
+<small>July 2025 · Field Notes</small><br>
+[Network Field Notes — July 2025](/2025/07/31/network-field-notes-july-2025.html)
+<br>
+
+<small>June 2025 · Field Notes</small><br>
+[Network Field Notes — June 2025](/2025/06/30/network-field-notes-june-2025.html)
+<br>
+
+<small>May 2025 · Field Notes</small><br>
+[Network Field Notes — May 2025](/2025/05/31/network-field-notes-may-2025.html)
+<br>
+
+<small>April 2025 · Field Notes</small><br>
+[Network Field Notes — April 2025](/2025/04/30/network-field-notes-april-2025.html)
+<br>
+
+<small>March 2025 · Field Notes</small><br>
+[Network Field Notes — March 2025](/2025/03/31/network-field-notes-march-2025.html)
+<br>
+
+<small>February 2025 · Field Notes</small><br>
+[Network Field Notes — February 2025](/2025/02/28/network-field-notes-february-2025.html)
+<br>
+
+<small>January 2025 · Field Notes</small><br>
+[Network Field Notes — January 2025](/2025/01/31/network-field-notes-january-2025.html)
+<br>
+
+<small>December 2024 · Field Notes</small><br>
+[Network Field Notes — December 2024](/2024/12/31/network-field-notes-december-2024.html)
+<br>
+
+<small>November 2024 · Field Notes</small><br>
+[Network Field Notes — November 2024](/2024/11/30/network-field-notes-november-2024.html)
+<br>
+
+<small>October 2024 · Field Notes</small><br>
+[Network Field Notes — October 2024](/2024/10/31/network-field-notes-october-2024.html)
+<br>
+
+<small>September 2024 · Field Notes</small><br>
+[Network Field Notes — September 2024](/2024/09/30/network-field-notes-september-2024.html)
+<br>
+
+<small>August 2024 · Field Notes</small><br>
+[Network Field Notes — August 2024](/2024/08/31/network-field-notes-august-2024.html)
+<br>
+
+<small>July 2024 · Field Notes</small><br>
+[Network Field Notes — July 2024](/2024/07/31/network-field-notes-july-2024.html)
+<br>
+
+<small>June 2024 · Field Notes</small><br>
+[Network Field Notes — June 2024](/2024/06/30/network-field-notes-june-2024.html)
+<br>
+
+<small>May 2024 · Field Notes</small><br>
+[Network Field Notes — May 2024](/2024/05/31/network-field-notes-may-2024.html)
+<br>
+
+<small>April 2024 · Field Notes</small><br>
+[Network Field Notes — April 2024](/2024/04/30/network-field-notes-april-2024.html)
+<br>
+
+<small>March 2024 · Field Notes</small><br>
+[Network Field Notes — March 2024](/2024/03/31/network-field-notes-march-2024.html)
+<br>
+
+<small>February 2024 · Field Notes</small><br>
+[Network Field Notes — February 2024](/2024/02/29/network-field-notes-february-2024.html)
 <br>
 
 <small>January 2024 · Field Notes</small><br>
